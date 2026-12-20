@@ -1,7 +1,7 @@
 # ImageToPdf
 _Merge images in a single pdf._
 
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C2VFGD)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C2VFGD)
 
 ## Install
 
